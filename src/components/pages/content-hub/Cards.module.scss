@@ -1,0 +1,56 @@
+.test-content-hub-section {
+    .content-hub-box-shadow {
+        box-shadow: 0px 0px 10px 0px #5225B51F;
+        border-radius: 9px;
+        border: 1px solid #EAEAEA;
+    }
+
+    .content-hub-img {
+        width: 100%;
+        height: 313px;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 8px 8px 0 0;
+        }
+    }
+
+    .slider-item-text {
+        width: 100%;
+        display: block;
+        padding: 24px;
+        position: relative;
+        bottom: initial;
+        left: initial;
+
+        h5 {
+            color: #2A2A2A;
+            font-weight: 450;
+            font-size: 14px;
+            line-height: 100%;
+            letter-spacing: 0;
+            margin: 0;
+        }
+
+        h3 {
+            color: #2A2A2A;
+            font-weight: 700;
+            font-size: 20px;
+            line-height: 100%;
+            letter-spacing: 0;
+            margin: 10px 0;
+        }
+
+        p {
+            color: #2A2A2A;
+            font-weight: 450;
+            font-size: 14px;
+            line-height: 100%;
+            letter-spacing: 0;
+            margin: 0;
+        }
+    }
+
+}

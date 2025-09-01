@@ -1,0 +1,33 @@
+@use '../styles/partials/colours.scss' as colors;
+
+.video-overlay-text-block {
+    display: flex;
+    flex-direction: column;
+    padding: 24px 20px;
+
+    @media (max-width: 575px) {
+        padding: 20px 16px 24px 16px;
+    }
+
+    .titleTag {
+        color: colors.$neutral-500;
+        margin-bottom: 12px;
+
+        @media (max-width: 575px) {
+            margin-bottom: 8px;
+        }
+    }
+
+    .headingBody {
+        color: colors.$neutral-800;
+        margin-bottom: 18px;
+
+        @media (max-width: 575px) {
+            margin-bottom: 12px;
+        }
+    }
+
+    .subText {
+        color: colors.$neutral-500;
+    }
+}

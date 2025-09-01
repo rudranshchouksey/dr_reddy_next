@@ -1,0 +1,2163 @@
+{
+  "page_title": "Contact Us",
+  "intro_text": "Get in touch with our global team using the map or locations listed below.",
+  "tabs": [
+    {
+      "id": "global_locations",
+      "title": "Global Locations",
+      "tab_data": {
+        "title": "We're providing medicines across borders",
+        "map_data": [
+          {
+            "title": "Global Offices",
+            "no_of_location": "78",
+            "markers": [
+              {
+                "country_name": "India",
+                "desc": "Bangalore, Karnataka",
+                "flag_image": "",
+                "coordinates": {
+                  "lat": 17.385,
+                  "lng": 78.4867
+                },
+                "sub_list": [
+                  "Test Location 1"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Research & Development Facilities",
+            "no_of_location": "08",
+            "markers": [
+              {
+                "country_name": "India",
+                "desc": "Bangalore, Karnataka",
+                "flag_image": "",
+                "coordinates": {
+                  "lat": 17.385,
+                  "lng": 78.4867
+                },
+                "sub_list": [
+                  "Test Location 1"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Manufacturing Facilities",
+            "no_of_location": "24",
+            "markers": [
+              {
+                "country_name": "India",
+                "desc": "Bangalore, Karnataka",
+                "flag_image": "",
+                "coordinates": {
+                  "lat": 17.385,
+                  "lng": 78.4867
+                },
+                "sub_list": [
+                  "Test Location 1"
+                ]
+              }
+            ]
+          }
+        ],
+        "sub_tabs": [
+          {
+            "title": "Asia",
+            "locations": [
+              {
+                "coutry_name": "India",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Pakistan",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Sri Lanka",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "China",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Japan",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Uzbekistan",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Iran",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Kazakhstan",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Russia",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Europe",
+            "locations": [
+              {
+                "coutry_name": "India",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Pakistan",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Sri Lanka",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "China",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Japan",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Uzbekistan",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Iran",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Kazakhstan",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Russia",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Africa",
+            "locations": [
+              {
+                "coutry_name": "India",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Pakistan",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Sri Lanka",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "China",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Japan",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Uzbekistan",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Iran",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Kazakhstan",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Russia",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "North America",
+            "locations": [
+              {
+                "coutry_name": "India",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Pakistan",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Sri Lanka",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "China",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Japan",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Uzbekistan",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Iran",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Kazakhstan",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Russia",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "South America",
+            "locations": [
+              {
+                "coutry_name": "India",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Pakistan",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Sri Lanka",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "China",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Japan",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Uzbekistan",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Iran",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Kazakhstan",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Russia",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Australia",
+            "locations": [
+              {
+                "coutry_name": "India",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Pakistan",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Sri Lanka",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "China",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Japan",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Uzbekistan",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Iran",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Kazakhstan",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              },
+              {
+                "coutry_name": "Russia",
+                "list": [
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "8-2-337, Road No. 3, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2900"
+                  },
+                  {
+                    "office_type": "Registered Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "7-1-27, Ameerpet, Hyderabad - 500016",
+                    "phone": "+91 40 2373 0888"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Survey No. 42, APIIC, Industrial Area, Bachupally, Hyderabad - 500090",
+                    "phone": "+91 40 2345 6789"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 110, Road No. 2, Banjara Hills, Hyderabad - 500034",
+                    "phone": "+91 40 4900 2929"
+                  },
+                  {
+                    "office_type": "Corporate Office",
+                    "company": "Dr. Reddy’s Laboratories Ltd.",
+                    "address": "Plot No. 2, Survey No. 62, Phase III, IDA Jeedimetla, Hyderabad - 500055",
+                    "phone": "+91 40 2783 4567"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "key_contacts",
+      "title": "Key Contacts",
+      "tab_data": {
+        "title": "Dr.Reddy’s Corporate Office",
+        "card_detail": {
+          "company": "Dr. Reddy’s Laboratories, Ltd.",
+          "address": "8-2-337, Road No. 3 Banjara Hills,<br/>Hyderabad,<br/>Telangana 500034, India",
+          "contact": "+91 40 4900 2900",
+          "location": "https://www.google.com/maps"
+        }
+      },
+      "sub_tabs": [
+        {
+          "id": "investors-and-shareholders",
+          "title": "Investors and Shareholders",
+          "section": [
+            {
+              "title": "Dr. Reddy’s<br/> Investor Relations",
+              "retail_section": {
+                "title": "Retail Investors and Shareholder Relations",
+                "description": "Retail shareholders can contact us for any investor services or queries related to shares.",
+                "email": "richa.pande@drreddys.com"
+              }
+            },
+            {
+              "title": "Our Investor Relations Team",
+              "team": [
+                {
+                  "name": "Richa Pande",
+                  "prodile_image_url": "/profile_image_1.jpg",
+                  "designation": "Head – Investor Relations, Corporate Communications & Sustainability",
+                  "email": "richa.pande@drreddys.com",
+                  "phone": "+91 40 4900 2900"
+                },
+                {
+                  "name": "Alkaaya Shikaram",
+                  "prodile_image_url": "/profile_image_2.jpg",
+                  "designation": "Investor Relations",
+                  "email": "alkaaya.shikaram@drreddys.com",
+                  "phone": "+91 40 4900 2900"
+                }
+              ]
+            },
+            {
+              "logo_url": "/crowdsource.svg",
+              "title": "For Investors",
+              "description": "Visit the Investor section for documents, stock information and other resources.",
+              "button_text": "Learn More",
+              "button_link": "/investors"
+            }
+          ]
+        },
+        {
+          "id": "potential-partners",
+          "title": "Potential Partners",
+          "section": [
+            {
+              "title": "Partner with Dr.Reddy’s",
+              "partners": [
+                {
+                  "title": "Business Partners",
+                  "desc": "Ensuring a continuous supply and maintaining quality are vital for affordable medicines. We collaborate with partners across the value chain.",
+                  "button_text": "Register with us",
+                  "button_link": "/"
+                },
+                {
+                  "title": "Research & Development Partners",
+                  "desc": "We work with nearly 50 partners globally, mainly in the USA, Western Europe, and India. Our R&D leverages external partnerships in development and manufacturing.",
+                  "button_text": "Post an enquiry",
+                  "button_link": "/"
+                }
+              ]
+            },
+            {
+              "logo_url": "/handshake.svg",
+              "title": "Partner with us to create the future of medicine",
+              "description": "Making a holistic impact on the health of patients worldwide requires us to work with partners across the healthcare value chain",
+              "button_text": "Learn More",
+              "button_link": "/learn-more"
+            }
+          ]
+        },
+        {
+          "id": "media",
+          "title": "Media",
+          "section": [
+            {
+              "title": "Media Relations",
+              "media": [
+                {
+                  "name": "Priya K.",
+                  "profile_image_url": "/new_profiel_11.jpg",
+                  "designation": "Communication Partner",
+                  "email": "richa.pande@drreddys.com"
+                }
+              ]
+            },
+            {
+              "logo_url": "/movie.svg",
+              "title": "Download our Media Guidelines",
+              "description": "Making a holistic impact on the health of patients worldwide requires us to work with partners across the healthcare value chain",
+              "button_text": "Learn More",
+              "button_link": "/learn-more"
+            }
+          ]
+        },
+        {
+          "id": "european-representatives",
+          "title": "European Representatives",
+          "section": [
+            {
+              "title": "General Data Protection Regulation (GDPR)",
+              "sub_title": "Under Article 27 of the GDPR, Dr. Reddy’s appointed EDPO as its GDPR Representative in the EU.",
+              "card_detail": {
+                "title": "You can contact EDPO regarding matters pertaining to the GDPR",
+                "sub_title": "by using EDPO’s online request form",
+                "link_text": "GDPR Data Request Form",
+                "link_url": "/",
+                "title_1": "by writing to EDPO at",
+                "desc_1": "Avenue Huart Hamoir 71, 1030 Brussels, Belgium"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "report_adverse_event",
+      "title": "Adverse Event Reporting",
+      "tab_data": {
+        "title": "Adverse Event Reporting",
+        "desc": "For adverse event reporting and medical information on our products and services, please contact us on below numbers/emails.",
+        "country_list": [
+          {
+            "country": "Algeria",
+            "country_redirect_url": "https://www.google.com",
+            "email": "mehdioukrine@drreddys.com",
+            "phone": "+213 770 57 1006"
+          },
+          {
+            "country": "Australia",
+            "country_redirect_url": "https://www.youtube.com",
+            "email": "sales.au@drreddys.com",
+            "phone": "1-800-733-397",
+            "time": "(Mon–Fri, 8am–6pm AEST)"
+          },
+          {
+            "country": "Bahrain",
+            "email": "alokk@drreddys.com"
+          },
+          {
+            "country": "Belarus",
+            "email": "adverse@drreddys.com",
+            "phone": "+375 17 336 17 24"
+          },
+          {
+            "country": "Bolivia",
+            "email": "alexm@drreddys.com",
+            "phone": "+56-973354882"
+          },
+          {
+            "country": "Brazil",
+            "email": "carebrasil@drreddys.com",
+            "phone": "+55-800-878-9055"
+          },
+          {
+            "country": "Brunei"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+@use 'colours' as colours;
+@import url('../../fonts/font-face.css');
+
+.display-text {
+    font-family: DRL Circular Book !important;
+    font-size: 80px !important;
+    line-height: 100%;
+    letter-spacing: -0.4px;
+
+    @media only screen and (max-width: 576px) {
+        font-size: 64px !important;
+    }
+}
+
+.h1 {
+    font-family: DRL Circular Book !important;
+    font-size: 56px !important;
+    line-height: 120% !important;
+    letter-spacing: -0.3px !important;
+
+    @media only screen and (max-width: 576px) {
+        font-size: 40px !important;
+    }
+}
+
+.h2 {
+    font-family: DRL Circular Book !important;
+    font-size: 48px !important;
+    line-height: 120% !important;
+    letter-spacing: -0.2px !important;
+
+    @media only screen and (max-width: 576px) {
+        font-size: 28px !important;
+    }
+}
+
+.h3 {
+    font-family: DRL Circular Book !important;
+    font-size: 32px !important;
+    line-height: 130% !important;
+    letter-spacing: -0.2px !important;
+
+    @media only screen and (max-width: 576px) {
+        font-size: 24px !important;
+    }
+}
+
+.h4 {
+    font-family: DRL Circular Book !important;
+    font-size: 24px !important;
+    line-height: 130% !important;
+    letter-spacing: 0px !important;
+
+    @media only screen and (max-width: 576px) {
+        font-size: 20px !important;
+    }
+}
+
+.para-1 {
+    font-family: DRL Circular Book !important;
+    font-size: 20px !important;
+    line-height: 140% !important;
+    letter-spacing: 0px !important;
+
+    @media only screen and (max-width: 576px) {
+        font-size: 18px !important;
+    }
+}
+
+.para-2 {
+    font-family: DRL Circular Book !important;
+    font-size: 18px !important;
+    // line-height: 160% !important;
+    letter-spacing: -0.1px !important;
+
+    @media only screen and (max-width: 576px) {
+        font-size: 16px !important;
+    }
+}
+
+.para-3 {
+    font-family: DRL Circular Book !important;
+    font-size: 16px !important;
+    // line-height: 160% !important;
+    letter-spacing: 0px !important;
+
+    @media only screen and (max-width: 576px) {
+        font-size: 14px !important;
+    }
+}
+
+.para-4 {
+    font-family: DRL Circular Book !important;
+    font-size: 14px !important;
+    line-height: 160% !important;
+    letter-spacing: 0.2px !important;
+
+    @media only screen and (max-width: 576px) {
+        font-size: 12px !important;
+        line-height: 130%;
+    }
+}
+
+.para-5 {
+    font-family: DRL Circular Book !important;
+    font-size: 22px !important;
+
+    @media only screen and (max-width: 576px) {
+        font-size: 20px !important;
+    }
+}
+
+
+.text-primary {
+    color: colours.$brand-100 !important;
+}
+
+.text-success {
+    color: #5DE3C1 !important;
+}
+
+.text-white {
+    color: colours.$surface-100 !important;
+}
+
+.text-secondary {
+    color: colours.$surface-200 !important;
+}
+
+.text-global {
+    color: colours.$neutral-100 !important
+}
+
+.text-gray {
+    color: colours.$neutral-200 !important;
+}
+
+.text-danger {
+    color: colours.$semantic-300 !important;
+}
+
+.text-neutral {
+    color: colours.$neutral-700 !important;
+}
+
+.text-natural-green {
+    color: colours.$green !important;
+}
+
+.text-neutral-800 {
+    color: colours.$neutral-800 !important;
+}
+
+.text-neutral-400 {
+    color: colours.$neutral-400 !important;
+}
+
+.font-weight-400 {
+    font-weight: 400 !important;
+}
+
+.font-weight-700 {
+    font-weight: 700 !important;
+}

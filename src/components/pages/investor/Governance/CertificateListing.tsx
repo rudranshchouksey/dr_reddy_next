@@ -1,0 +1,154 @@
+"use client";
+
+import React, { useEffect, useState } from "react";
+import { Box, Skeleton, useTheme, useMediaQuery } from "@mui/material";
+import ReddyTypography from "@/components/common/ReddyTypography";
+import arrowRight from '@/assets/images/arrow-right-solid.svg';
+
+interface ReportItem {
+  id?: string;
+  attributes: {
+    title?: string;
+    field_inventoryfiletype: string;
+    changed: string;
+    field_year_secfillings: string;
+  };
+  relationships?: {
+    field_file_certificates?: {
+      data?: {
+        id: string;
+      };
+    };
+  };
+  fileUrl?: string;
+}
+
+const CertificateListing = () => {
+  const [certificates, setCertificates] = useState<ReportItem[]>([]);
+  const [loading, setLoading] = useState(true);
+
+  const theme = useTheme();
+  const isSmallScreen = useMediaQuery(theme.breakpoints.down("md"));
+
+  useEffect(() => {
+    const fetchCertificates = async () => {
+      try {
+        const endpoint = "/jsonapi/node/certifications?include=field_file_certificates";
+        const response = await fetch(`/api/server-api-call?apiEndpoint=${encodeURIComponent(endpoint)}`, {
+          method: "GET",
+          headers: { "Content-Type": "application/json" },
+          cache: "no-store",
+        });
+
+        if (!response.ok) throw new Error("Failed to fetch certificates");
+
+        const data = await response.json();
+        const reports: ReportItem[] = data.data || [];
+        const included = data.included || [];
+
+        const reportsWithFileUrl = reports.map((report) => {
+          const fileId = report.relationships?.field_file_certificates?.data?.id;
+          const file = included.find((f: { id: string }) => f.id === fileId);
+          const fileUrl = file?.attributes?.uri?.url || "";
+          return { ...report, fileUrl };
+        });
+
+        setCertificates(reportsWithFileUrl);
+      } catch (error) {
+        console.error("Error fetching certificates:", error);
+      } finally {
+        setLoading(false);
+      }
+    };
+
+    fetchCertificates();
+  }, []);
+
+  const formatDate = (dateStr: string) => {
+    return new Date(dateStr).toLocaleDateString("en-GB", {
+      day: "2-digit",
+      month: "short",
+      year: "numeric",
+    });
+  };
+
+  if (loading) {
+    return <Skeleton variant="rectangular" width="100%" height={200} />;
+  }
+
+  return (
+    <Box sx={{ display: "flex", flexDirection: "column", gap: "100px" }}>
+      <Box>
+        <Box
+          display="flex"
+          flexDirection={isSmallScreen ? "column" : "row"}
+          alignItems={isSmallScreen ? "left" : "center"}
+          justifyContent="space-between"
+          pb="64px"
+        >
+          <ReddyTypography variant="H3" sx={{ color: "#6A6A6A" }}>
+            ISO20400
+          </ReddyTypography>
+        </Box>
+
+        <Box
+          sx={{
+            display: "grid",
+            gridTemplateColumns: isSmallScreen ? "repeat(1, 1fr)" : "repeat(3, 1fr)",
+            gap: 3,
+          }}
+        >
+          {certificates.map((item, index) => (
+            <a
+              key={item.id ?? index}
+              href={item.fileUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{
+                color: "initial",
+                display: "inline-block",
+                minHeight: "130px",
+                height: "100%",
+              }}
+            >
+              <Box
+                sx={{
+                  padding: "16px",
+                  backgroundColor: "#EAEAEA",
+                  borderRadius: "8px",
+                  height: "100%",
+                  display: "flex",
+                  flexDirection: "column",
+                  justifyContent: "space-between",
+                }}
+              >
+                <ReddyTypography
+                  sx={{
+                    display: "flex",
+                    alignItems: "center",
+                    justifyContent: "space-between",
+                  }}
+                  variant="B2"
+                  fontWeight={700}
+                >
+                  {item.attributes.title}
+                  <img
+                    src={arrowRight.src}
+                    alt={item.attributes.title}
+                    width="24px"
+                    height="24px"
+                  />
+                </ReddyTypography>
+                <ReddyTypography variant="Tg">
+                  PDF | {formatDate(item.attributes.changed)}
+                </ReddyTypography>
+              </Box>
+            </a>
+          ))}
+        </Box>
+      </Box>
+    </Box>
+  );
+};
+
+export default CertificateListing;

@@ -1,0 +1,97 @@
+@use '../../../assets/styles/partials/colours.scss';
+
+.enquiry-title {
+    margin-bottom: 64px;
+    @media (max-width:575px) {
+        margin-bottom: 56px;
+    }
+    h2 {
+        margin-bottom: 16px;
+    }
+}
+
+.personal-information-detail {
+    max-width: 600px;
+    width: 100%;
+
+
+    h3 {
+        margin-bottom: 40px;
+
+        @media (max-width:575px) {
+            margin-bottom: 36px;
+        }
+    }
+
+    input {
+        padding-bottom: 5px;
+
+        &::placeholder {
+            color: colours.$neutral-400;
+            opacity: 1;
+        }
+    }
+
+    p {
+        color: colours.$neutral-200;
+        padding-bottom: 10px;
+    }
+
+    .MuiInputAdornment-root {
+        color: colours.$neutral-200;
+        font-weight: 500;
+    }
+
+    // span {
+    //     color: colours.$semantic-300;
+    //     margin-left: 2px;
+    // }
+
+    .personal-info {
+        margin-bottom: 28px;        
+    }
+    
+    .enquiry-card {
+        margin-bottom: 72px;
+        @media (max-width:575px) {
+            margin-bottom: 48px;
+        }
+        textarea{
+            width: 100%;
+            padding: 19px 16px;
+            color: colours.$neutral-300;
+            height: 216px;
+            outline: unset;
+            border-radius: 4px;
+            border-color: colours.$stroke-100;
+            &::placeholder{
+                color: colours.$neutral-300;
+            }
+        }
+        .MuiInputBase-root{
+            &:hover{
+                &::before{
+                    border-color: colours.$brand-100;
+                }
+            }
+            &::before{
+                border-color: colours.$stroke-100;
+                bottom: -5px;
+            }
+            &::after{
+                bottom: -5px; 
+                border-color: #9747FF;  
+            }
+            // When error is present
+            &.Mui-error {
+                &::after {
+                    border-color: colours.$semantic-300;
+                }
+            }
+        }
+    }
+
+    .enquiry-card-last-child {
+        margin-bottom: 0px !important;
+    }
+}

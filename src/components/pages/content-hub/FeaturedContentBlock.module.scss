@@ -1,0 +1,56 @@
+.featuredBlock {
+  display: flex;
+  flex-direction: column;
+  border-radius: 8px;
+  padding: 0 16px;
+  overflow: hidden;
+
+
+  @media (min-width: 768px) {
+    flex-direction: row;
+    gap: 80px;
+    padding: 0 40px;
+
+  }
+}
+
+.imageSection {
+  position: relative;
+  flex: 1;
+
+  img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+  }
+}
+
+.textSection {
+  flex: 1;
+  padding: 20px;
+  text-align: center;
+
+  h2 {
+    margin-top: 10px;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.4;
+    white-space: pre-line; // allows \n line breaks on mobile
+  }
+
+  p {
+    margin-top: 10px;
+
+    @media (max-width: 767px) {
+      display: none;
+    }
+  }
+
+  @media (min-width: 768px) {
+    text-align: left; // desktop: align left
+
+    h2 {
+      white-space: normal; // remove forced line breaks
+    }
+  }
+}

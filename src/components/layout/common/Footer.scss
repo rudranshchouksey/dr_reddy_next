@@ -1,0 +1,182 @@
+@use "../../../assets/styles/partials/colours.scss" as colors;
+
+.footer {
+    background: colors.$brand-100;
+    padding: 48px 80px;
+    position: relative;
+    z-index: 9;
+
+    @media (max-width:991px) {
+        padding: 56px 16px 30px 16px;
+    }
+
+    .footer-logo {
+        a {
+            max-width: 203px;
+            display: block;
+
+            img {
+                margin-bottom: 16px;
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+
+                @media (max-width:767px) {
+                    margin-bottom: 25px;
+                }
+            }
+        }
+
+        p {
+            color: colors.$neutral-700;
+            font-size: 16px;
+
+            @media (max-width:767px) {
+                display: none;
+            }
+        }
+
+    }
+
+    .footer-menubar {
+        padding-bottom: 42px;
+        margin-bottom: 42px;
+        border-bottom: 1px solid colors.$neutral-600;
+
+        @media (max-width:767px) {
+            margin-bottom: 0px;
+            padding-bottom: 0px;
+            border: unset;
+        }
+    }
+
+    .footer-widget {
+        h3 {
+            color: colors.$neutral-500;
+            font-weight: 700;
+            font-size: 18px;
+            line-height: 160%;
+            letter-spacing: -0.5px;
+            margin-bottom: 20px;
+
+        }
+
+        .footer-widget-menu {
+            @media (max-width:767px) {
+                border-bottom: 1px solid colors.$interaction-400;
+                margin-bottom: 28px;
+                padding-bottom: 28px;
+            }
+
+            .footer-widget-menu-list {
+                a {
+                    color: colors.$surface-100;
+                    font-weight: 450;
+                    font-size: 18px;
+                    line-height: 160%;
+                    letter-spacing: -0.5px;
+                    margin-bottom: 12px;
+                    display: block;
+                    text-decoration: unset;
+
+                    @media (max-width:991px) {
+                        font-size: 16px;
+                    }
+                }
+            }
+        }
+    }
+
+    .footer-wrp {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        @media (max-width:991px) {
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        @media (max-width:767px) {
+            flex-direction: column-reverse;
+            gap: 28px;
+        }
+
+        .footer-menu {
+            display: flex;
+            gap: 32px;
+
+            @media (max-width: 575px) {
+                flex-wrap: wrap;
+                justify-content: center;
+                row-gap: 12px;
+                column-gap: 32px;
+            }
+
+            a {
+                // color: #EAEAEA;
+                // font-weight: 500;
+                // font-size: 16px;
+                // line-height: 100%;
+                // letter-spacing: 0;
+                // text-decoration: unset;
+
+                @media (max-width:767px) {
+                    // font-size: 14px;
+                }
+            }
+        }
+
+        p {
+            // font-weight: 450;
+            // font-size: 14px;
+            // line-height: 160%;
+            // letter-spacing: 0;
+            // color: #B090F8;
+            // display: none;
+
+            @media (max-width:767px) {
+                display: block;
+                text-align: center;
+            }
+        }
+
+        .cmp-revoke-consent {
+            position: initial;
+            background: transparent;
+            color: colors.$neutral-500;
+            padding: 0;
+            box-shadow: none;
+            outline: none;
+            border: none;
+            font-size: 16px;
+            line-height: 24px;
+            cursor: pointer;
+
+            @media (max-width: 575px) {
+                font-size: 14px;
+                line-height: 21px;
+            }
+        }
+    }
+
+    .copyright {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        color: colors.$surface-100;
+
+        .spcial-icons {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+
+            a {
+                svg {
+                    color: colors.$neutral-500;
+                }
+            }
+        }
+    }
+}

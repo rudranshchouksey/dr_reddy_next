@@ -1,0 +1,482 @@
+@use '../../../assets/styles/partials/colours.scss' as colours;
+
+.contact-us-wrap {
+    margin-bottom: 200px;
+
+    @media (max-width:575px) {
+        margin-bottom: 72px;
+    }
+}
+
+.contact-us-section {
+    padding: 48px 0px 64px;
+    position: relative;
+
+    &::before {
+        content: '';
+        max-width: 477px;
+        width: 100%;
+        height: 190px;
+        background: linear-gradient(51.08deg, rgba(82, 37, 181, 0.6) 10.93%, rgba(255, 255, 255, 0.6) 55.94%);
+        filter: blur(188px);
+        position: absolute;
+        z-index: -1;
+        top: 0;
+
+        @media (max-width:575px) {
+            filter: blur(80px);
+            max-width: 250px;
+            height: 150px;
+            left: 10px;
+        }
+    }
+
+    &::after {
+        content: "";
+        filter: blur(150px);
+        background: linear-gradient(51.08deg, #5225b599 10.93%, #fff9 55.94%);
+        width: 100%;
+        max-width: 330px;
+        height: 156px;
+        position: absolute;
+        top: auto;
+        left: auto;
+        right: 0;
+        border-radius: 130px;
+        transform: rotate(135deg);
+        bottom: -50px;
+        z-index: -1;
+
+        @media (max-width:575px) {
+            max-width: 250px;
+            left: auto;
+            right: 20px;
+            bottom: -149px;
+            filter: blur(170px);
+        }
+    }
+
+    h1 {
+        margin-bottom: 4px;
+
+        @media (max-width:575px) {
+            margin-bottom: 8px;
+        }
+    }
+}
+
+// map
+.location-tab {
+
+    .global-map-container {
+        width: 100%;
+        height: 100%;
+        min-height: 640px;
+        max-width: 100%;
+        margin: 0;
+        padding: 0;
+
+        @media (max-width: 575px) {
+            min-height: 215px;
+            max-width: 100%;
+        }
+
+        .leaflet-touch .leaflet-control-attribution,
+        .leaflet-touch .leaflet-control-layers,
+        .leaflet-touch .leaflet-bar {
+            display: none !important;
+        }
+
+        .leaflet-popup {
+            margin-bottom: 0px;
+        }
+
+        .custom-popup {
+            .leaflet-popup-content-wrapper {
+                padding: 10px 28px 10px 10px !important;
+                background: #fff;
+                border: 1px solid #EAEAEA;
+                box-shadow: 2px 2px 12px 0px #0000001A;
+
+                .leaflet-popup-content {
+                    margin: 0;
+                }
+            }
+        }
+
+        .leaflet-popup-tip {
+            display: none;
+        }
+
+    }
+
+    button {
+        text-transform: capitalize;
+        font-weight: 600;
+    }
+
+    .medicines-map {
+        img {
+            width: 100%;
+            height: 100%;
+        }
+    }
+
+    .medicines-provider {
+        margin-bottom: 80px;
+
+        @media (max-width:991px) {
+            margin-bottom: 48px;
+        }
+    }
+
+    h3 {
+        // margin: 64px 0px 80px 0px;
+
+        @media (max-width:575px) {
+            // margin: 40px 0px 48px 0px;
+        }
+    }
+
+    .global-offices-btn {
+        max-width: 370px;
+        width: 100%;
+
+        @media (max-width:575px) {
+            max-width: 100%;
+        }
+
+        button {
+            width: 100%;
+            justify-content: start;
+            display: flex;
+            gap: 16px;
+            font-weight: 500;
+            padding: 10px 24px !important;
+            margin-bottom: 16px;
+            border-radius: 50px;
+
+            span {
+                font-weight: 700;
+            }
+
+            &:hover {
+                background-color: colours.$surface-300;
+            }
+
+            @media (max-width: 767px) {
+                padding: 12px 18px;
+                margin-bottom: 0;
+            }
+        }
+
+        .active-btn {
+            background-color: colours.$surface-300;
+            font-weight: 700;
+
+            span {
+                color: colours.$brand-100;
+            }
+        }
+    }
+}
+
+// Country Tab
+
+.country-tab {
+    margin-top: 160px;
+
+    @media (max-width:991px) {
+        margin-top: 73px;
+    }
+
+    @media (max-width:575px) {
+        padding-top: 73px;
+        border-top: 1px solid colours.$neutral-500;
+    }
+
+    .MuiAccordion-root::before {
+        display: none;
+    }
+
+    .country-tab-wrap {
+        margin-bottom: 64px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        @media (max-width:991px) {
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 24px;
+            align-items: baseline;
+            margin-bottom: 30px;
+        }
+
+        button {
+            border: 1px solid colours.$neutral-200;
+            border-radius: 50px;
+            padding: 12px 32px !important;
+
+            @media (max-width:575px) {
+                padding: 12px 28px !important;
+            }
+
+            &:hover {
+                box-shadow: 0px 0px 24px 0px #5225B514;
+                border-color: colours.$neutral-700;
+            }
+        }
+
+        .Mui-selected {
+            background-color: colours.$surface-200;
+            color: colours.$surface-100 !important;
+        }
+
+        .country-tab-list {
+            @media (max-width:575px) {
+                margin: auto 16px !important;
+            }
+        }
+    }
+
+    .MuiAccordionDetails-root {
+        padding: 0px 32px 32px 32px;
+
+        @media (max-width:991px) {
+            padding: 0px 20px 20px 20px;
+        }
+    }
+
+    .MuiAccordionSummary-content {
+        margin: 36px 0px;
+
+        @media (max-width:991px) {
+            margin: 24px 0px;
+        }
+    }
+
+    .MuiAccordionSummary-root {
+        padding: 0px 30px;
+
+        @media (max-width:991px) {
+            padding: 0px 20px;
+        }
+    }
+
+    .MuiAccordionSummary-content {
+        &.Mui-expanded {
+            margin: 34px 0px;
+
+            @media (max-width:991px) {
+                margin: 20px 0px;
+            }
+        }
+    }
+
+    .MuiTabPanel-root {
+        padding: 0px;
+    }
+
+    .MuiTabs-indicator {
+        display: none;
+    }
+
+    .MuiTabs-list {
+        gap: 16px;
+        // overflow-x: auto;
+        // scrollbar-width: none;
+    }
+}
+
+.india-office {
+    box-shadow: unset !important;
+    border: 1px solid colours.$neutral-500;
+    border-radius: 8px !important;
+    margin-bottom: 16px;
+
+    @media (max-width:575px) {
+        border: unset;
+        border-bottom: 1px solid colours.$neutral-500;
+        border-radius: 0px !important;
+        margin-bottom: 0px;
+    }
+
+    .india-office-location {
+        background-color: colours.$surface-500;
+        padding: 20px;
+        border-radius: 8px;
+        min-height: 222px;
+        height: 100%;
+
+        .india-corporate-office {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 24px;
+
+            svg {
+                font-size: 24px;
+                color: colours.$neutral-200;
+            }
+        }
+
+        h4 {
+            margin: 8px 0px 24px 0px;
+        }
+
+        a {
+            display: flex;
+            align-items: end;
+            gap: 6px;
+            text-decoration: unset;
+        }
+    }
+}
+
+.pagination-card {
+    margin-top: 64px;
+
+    @media (max-width:575px) {
+        margin-top: 16px;
+    }
+
+    .MuiPagination-ul {
+        @media (max-width:575px) {
+            justify-content: end;
+        }
+    }
+
+    li {
+        button {
+            background-color: transparent;
+            color: colours.$neutral-200;
+            font-size: 20px;
+            font-weight: 500;
+
+            @media (max-width:991px) {
+                font-size: 18px;
+            }
+        }
+
+        & :hover {
+            background-color: transparent;
+            color: colours.$brand-100;
+        }
+
+        & :disabled {
+            color: colours.$interaction-300 !important;
+        }
+
+        & .Mui-selected {
+            background-color: transparent !important;
+            color: colours.$brand-100;
+            font-weight: 700;
+        }
+
+        .MuiPaginationItem-previousNext {
+            color: colours.$brand-100;
+
+            svg {
+                font-size: 35px;
+            }
+        }
+    }
+}
+
+.global-location-tab {
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0.3) 0%, #FFFFFF 13.76%, #FFFFFF 87.47%, rgba(255, 255, 255, 0) 100%);
+    padding-left: 40px;
+
+    .MuiTabs-list {
+        overflow-x: auto;
+        scrollbar-width: none;
+        gap: 48px;
+
+        @media (max-width: 575px) {
+            gap: 32px;
+        }
+    }
+
+    .MuiTabs-indicator {
+        background-color: colours.$brand-100;
+        border-radius: 4px 4px 0px 0px;
+    }
+
+    button {
+        padding: 22px 0px;
+
+        @media (max-width: 575px) {
+            padding: 12px 0px;
+        }
+    }
+
+    .Mui-selected {
+        color: colours.$brand-100 !important;
+    }
+}
+
+.mobile-tab-menu {
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0.3) 0%, #FFFFFF 13.76%, #FFFFFF 87.47%, rgba(255, 255, 255, 0) 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    button {
+        margin: 14px auto;
+        padding: 0px;
+    }
+
+}
+
+.drawerContent-parent {
+    position: relative;
+
+    .drawerPaper {
+        border-top-left-radius: 16px;
+        border-top-right-radius: 16px;
+    }
+
+    .drawerContent {
+        padding: 16px 0;
+    }
+
+    .header {
+        display: flex;
+        justify-content: end;
+        align-items: center;
+        padding: 0 16px;
+        position: relative;
+        margin-bottom: 8px;
+
+        .dragIndicator {
+            position: absolute;
+            top: 8px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 40px;
+            height: 4px;
+            background-color: #ccc;
+            border-radius: 2px;
+        }
+    }
+
+    .listItem {
+        padding-left: 16px;
+        padding-right: 16px;
+        border-top: 1px solid #eee;
+
+        &:last-child {
+            border-bottom: 1px solid #eee;
+        }
+    }
+
+    .checkIcon {
+        min-width: auto;
+        margin-left: auto;
+
+        svg {
+            color: #b7513a; // Use your desired checkmark color
+        }
+    }
+}

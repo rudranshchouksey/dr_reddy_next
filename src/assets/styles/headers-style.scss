@@ -1,0 +1,219 @@
+@use "./partials/colours.scss" as colors;
+
+.desktop-section-headers {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    width: 100%;
+
+    .title-box {
+        display: flex;
+        flex-direction: column;
+
+        .title-wrapper {
+            display: flex;
+            align-items: center;
+
+            .title-wrapper-icon {
+                display: none;
+            }
+
+            @media (max-width: 575px) {
+                .title-wrapper-icon {
+                    display: inline-flex;
+                    color: colors.$brand-100;
+                    font-size: 28px;
+                }
+
+                h2 {
+                    color: colors.$brand-100 !important;
+                }
+            }
+        }
+
+
+    }
+
+    .button-box {
+        @media (max-width: 575px) {
+            display: none;
+        }
+    }
+}
+
+.desktop-page-headers {
+    position: relative;
+
+    .desktop-page-title-box {
+        display: flex;
+        flex-direction: column;
+        justify-content: start;
+        align-items: start;
+        align-content: center;
+
+        // &::before {
+        //     content: '';
+        //     max-width: 477px;
+        //     width: 100%;
+        //     height: 190px;
+        //     background: linear-gradient(51.08deg, rgba(82, 37, 181, 0.6) 10.93%, rgba(255, 255, 255, 0.6) 55.94%);
+        //     filter: blur(188px);
+        //     position: absolute;
+        //     z-index: -1;
+        //     top: 0;
+        // }
+
+        // &::after {
+        //     content: "";
+        //     filter: blur(150px);
+        //     background: linear-gradient(51.08deg, #5225b599 10.93%, #fff9 55.94%);
+        //     width: 100%;
+        //     max-width: 330px;
+        //     height: 156px;
+        //     position: absolute;
+        //     top: auto;
+        //     left: auto;
+        //     right: 0;
+        //     border-radius: 130px;
+        //     transform: rotate(135deg);
+        //     bottom: -50px;
+        //     z-index: -1;
+        // }
+
+    }
+
+    .left-aligned {
+        // margin-top: 48px;
+        margin-bottom: 24px;
+
+        p {
+            margin-top: 5px;
+        }
+    }
+
+    .inner-header {
+        margin-top: 136px;
+        margin-bottom: 64px;
+
+        @media (max-width: 575px) {
+            margin: 16px auto;
+        }
+
+        span {
+            margin-bottom: 16px;
+
+            @media (max-width: 575px) {
+                margin-bottom: 4px;
+            }
+        }
+
+        p {
+            margin-top: 8px;
+        }
+    }
+
+    .center-aligned {
+        display: flex;
+        align-items: center;
+
+        h1 {
+            margin-top: 152px;
+            margin-bottom: 40px;
+        }
+
+    }
+
+    .investor-header {
+        // margin-top: 80px;
+        // margin-bottom: 74px;
+
+        @media (max-width: 575px) {
+            margin: 16px auto;
+        }
+
+        span {
+            margin-bottom: 16px;
+
+            @media (max-width: 575px) {
+                margin-bottom: 4px;
+            }
+        }
+    }
+
+}
+
+.callouts-card {
+
+    &.desktop_callout_purple {
+        background-color: colors.$surface-300;
+    }
+
+    &.desktop_callout_grey {
+        background-color: colors.$surface-500;
+    }
+
+    padding: 32px 40px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    @media (max-width:575px) {
+        flex-direction: column;
+        align-items: center;
+        border-radius: 0px;
+
+        &.mobile_small {
+            padding: 40px 16px;
+        }
+
+        &.mobile_large {
+            padding: 80px 16px;
+        }
+    }
+
+    .callouts-card-image-text-box {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+
+        @media (max-width:575px) {
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+        }
+
+        h4 {
+            margin-bottom: 8px;
+
+            @media (max-width:575px) {
+                text-align: center;
+                margin-bottom: 12px;
+            }
+        }
+
+        p {
+            @media (max-width:575px) {
+                text-align: center;
+            }
+        }
+    }
+
+    .callouts-card-button-box {
+        @media (max-width:575px) {
+            margin-top: 40px;
+        }
+    }
+}
+
+.footer-cards-container {
+    background-color: colors.$surface-300;
+    padding: 80px 0px 120px 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    @media (max-width:991px) {
+        padding: 80px 16px;
+    }
+}

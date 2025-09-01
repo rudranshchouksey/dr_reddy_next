@@ -1,0 +1,50 @@
+@use './partials/colours.scss' as colours;
+
+.custom-textfield-input {
+    max-width: 345px;
+    width: 100%;
+
+    @media (max-width:991px) {
+        order: -1;
+    }
+
+    @media (max-width:575px) {
+        max-width: 100%;
+    }
+
+    .MuiInputBase-root {
+        border-radius: 50px;
+    }
+
+    input {
+        padding: 12.5px 14px 12.5px 20px;
+        font-size: 16px;
+
+        &::placeholder {
+            color: colours.$neutral-100;
+            opacity: 1;
+        }
+
+        @media (max-width:575px) {
+            font-size: 14px;
+        }
+    }
+
+    .MuiFormControl-root {
+        fieldset {
+            border-color: colours.$stroke-100;
+        }
+
+        &:hover {
+            fieldset {
+                border-color: colours.$brand-100 !important;
+            }
+        }
+
+        .Mui-focused {
+            fieldset {
+                border-color: colours.$brand-100 !important;
+            }
+        }
+    }
+}

@@ -1,0 +1,73 @@
+@use "../styles/partials/colours.scss" as colors;
+
+.custom-accordion {
+
+    .MuiPaper-root {
+        border: 1px solid colors.$neutral-500;
+        box-shadow: unset !important;
+        border-radius: 8px !important;
+
+        @media (max-width: 575px) {
+            border-radius: 0px !important;
+            border-width: 0px;
+            border-bottom: 1px solid colors.$neutral-500;
+
+        }
+
+        &:hover {
+            background-color: colors.$interaction-100;
+        }
+    }
+
+    .MuiAccordion-root::before {
+        display: none;
+    }
+
+    .MuiAccordionDetails-root {
+        padding: 0px 32px 32px 32px !important;
+
+        @media (max-width:575px) {
+            padding: 0px 16px 24px 16px !important;
+        }
+    }
+
+    .MuiAccordionSummary-content {
+        margin: 32px 0px !important;
+
+        @media (max-width:575px) {
+            margin: 24px 0px 16px 0px !important;
+        }
+    }
+
+    .MuiAccordionSummary-root {
+        padding: 0px 32px !important;
+
+        @media (max-width:575px) {
+            padding: 0px 16px !important;
+        }
+    }
+
+    .MuiAccordionSummary-content {
+        &.Mui-expanded {
+            margin: 34px 0px !important;
+
+            @media (max-width:575px) {
+                margin: 24px 0px 16px 0px !important;
+            }
+        }
+    }
+
+    .MuiTabPanel-root {
+        padding: 0px;
+    }
+
+    .MuiTabs-indicator {
+        display: none;
+    }
+
+    .MuiTabs-list {
+        gap: 16px;
+        // overflow-x: auto;
+        // scrollbar-width: none;
+    }
+}

@@ -1,0 +1,37 @@
+
+
+@font-face {
+    font-family: 'DRL Circular';
+    src: url('DRLCircular-Black.woff2') format('woff2'),
+        url('DRLCircular-Black.woff') format('woff');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DRL Circular';
+    src: url('DRLCircular-Bold.woff2') format('woff2'),
+        url('DRLCircular-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DRL Circular Book';
+    src: url('DRLCircular-Book.woff2') format('woff2'),
+        url('DRLCircular-Book.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DRL Circular';
+    src: url('DRLCircular-Light.woff2') format('woff2'),
+        url('DRLCircular-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}

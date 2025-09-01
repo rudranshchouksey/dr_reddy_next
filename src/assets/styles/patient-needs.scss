@@ -1,0 +1,53 @@
+@use './partials/colours.scss' as colours;
+
+.patientNeedWrapper {
+  .swiper-initialized {
+    height: 100%;
+  }
+
+  .swiper-slide {
+    background-color: colours.$surface-300;
+    border-radius: 8px;
+    // width: 280px !important;
+    // width: 100% !important;
+    // max-width: 320px;
+
+    @media only screen and (max-width: 768px) {
+      // width: 200px !important;
+      height: 190px;
+    }
+  }
+
+  .arrowBtn {
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+  }
+}
+
+.theme-pagination .swiper-pagination-bullet {
+  cursor: pointer;
+  width: 60px;
+  margin: 0 !important;
+  border-radius: 0;
+  height: 4px;
+
+  &.swiper-pagination-bullet {
+    background-color: colours.$brand-100;
+  }
+
+  &:first-child {
+    border-top-left-radius: 9999px;
+    border-bottom-left-radius: 9999px;
+  }
+
+  &:last-child {
+    border-bottom-right-radius: 9999px;
+    border-top-right-radius: 9999px;
+  }
+}
+
+.theme-pagination .swiper-pagination {
+  position: initial;
+  display: flex;
+}

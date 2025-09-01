@@ -1,0 +1,44 @@
+@use './colours';
+
+:root {
+  --brand-100: #{colours.$brand-100};
+  --brand-200: #{colours.$brand-200};
+  --brand-300: #{colours.$brand-300};
+  --brand-400: #{colours.$brand-400};
+  --brand-500: #{colours.$brand-500};
+  --brand-600: #{colours.$brand-600};
+  --brand-700: #{colours.$brand-700};
+  --brand-800: #{colours.$brand-800};
+  --brand-900: #{colours.$brand-900};
+
+  --neutral-100: #{colours.$neutral-100};
+  --neutral-200: #{colours.$neutral-200};
+  --neutral-300: #{colours.$neutral-300};
+  --neutral-400: #{colours.$neutral-400};
+  --neutral-500: #{colours.$neutral-500};
+  --neutral-600: #{colours.$neutral-600};
+  --neutral-700: #{colours.$neutral-700};
+  --neutral-800: #{colours.$neutral-800};
+
+  --surface-100: #{colours.$surface-100};
+  --surface-200: #{colours.$surface-200};
+  --surface-300: #{colours.$surface-300};
+  --surface-400: #{colours.$surface-400};
+  --surface-500: #{colours.$surface-500};
+
+  --stroke-100: #{colours.$stroke-100};
+  --stroke-200: #{colours.$stroke-200};
+  --stroke-300: #{colours.$stroke-300};
+
+  --interaction-100: #{colours.$interaction-100};
+  --interaction-200: #{colours.$interaction-200};
+  --interaction-300: #{colours.$interaction-300};
+  --interaction-400: #{colours.$interaction-400};
+  --interaction-500: #{colours.$interaction-500};
+  --interaction-600: #{colours.$interaction-600};
+
+  --semantic-100: #{colours.$semantic-100};
+  --semantic-200: #{colours.$semantic-200};
+  --semantic-300: #{colours.$semantic-300};
+  --green: #{colours.$green};
+}

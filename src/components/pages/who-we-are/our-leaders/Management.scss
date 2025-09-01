@@ -1,0 +1,101 @@
+@use "../../../../assets/styles/partials/colours.scss" as colors;
+
+.management-member {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    opacity: 0.5;
+    max-height: 316px;
+
+    &.member-active-card {
+        opacity: 1;
+    }
+
+    img {
+        width: 100%;
+        height: 100%;
+        min-height: 316px;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+
+    &::before {
+        content: '';
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(180deg, rgba(0, 0, 0, 0) 61.97%, #000000 96.25%);
+        position: absolute;
+    }
+
+    .member-information {
+        position: absolute;
+        z-index: 99;
+        bottom: 0;
+        padding: 24px;
+
+        @media (max-width: 575px) {
+            padding: 20px;
+        }
+    }
+}
+
+.member-profile-wrap {
+    position: relative;
+
+    .member-close-icon {
+        cursor: pointer;
+        position: fixed;
+        top: 32px;
+        right: 12px;
+        color: #FFFFFF;
+        z-index: 9;
+    }
+
+    .MuiPaper-elevation {
+        border-radius: 16px 16px 0px 0px;
+    }
+
+    .member-profile {
+        border-radius: 10px 10px 0px 0px;
+        position: relative;
+
+        img {
+            width: 100%;
+            height: 100%;
+        }
+
+    }
+
+    .member-personal-detail {
+        padding: 20px 16px;
+
+        h3 {
+            margin-bottom: 4px;
+        }
+
+        span {
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        h6 {
+            margin-bottom: 12px;
+        }
+    }
+}
+
+.our-founder-card {
+    margin-bottom: 50px;
+
+    @media (max-width:575px) {
+        margin-bottom: 72px;
+    }
+}
+
+.management-tab {
+    margin-bottom: 150px;
+
+    @media (max-width:575px) {
+        margin-bottom: 95px;
+    }
+}

@@ -1,0 +1,35 @@
+@media only screen and (max-width: 767px) {
+  .how-we-work-banner {
+    &.main-wrp{
+      padding: 0;
+      h2,p {
+        padding-inline: 16px;
+      }
+    }
+  }
+  .patientNeedWrapper {
+    flex-direction: column;
+  }
+}
+
+.how-we-work-banner {
+  img.object-cover {
+    border-radius: 8px;
+  
+    @media only screen and (max-width: 767px) {
+      border-radius: 0;
+    }
+  }
+  
+}
+
+.our-buisnesses-banner {
+  .video-wrp {
+    & > div {
+      border-radius: 8px;
+      @media only screen and (max-width: 768px) {
+        border-radius: 0;
+      }
+    }
+  }
+}

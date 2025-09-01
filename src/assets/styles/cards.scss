@@ -1,0 +1,326 @@
+@use './partials/colours.scss' as colours;
+
+.image-card,
+.shadow-card {
+  overflow: hidden;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+  border-radius: 8px;
+  flex: 1;
+
+  &__image-wrapper {
+    overflow: hidden;
+    // height: 316px;
+  }
+
+  .shadow-card-height {
+    @media (min-width: 575px) {
+      height: 316px;
+    }
+  }
+
+  &__img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+    // border-radius: 8px;
+    height: 100%;
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    padding-top: 24px;
+  }
+
+  &__text {
+    line-height: 1.4;
+    margin-bottom: 16px;
+  }
+
+  &__labels {
+    color: #6a6a6a;
+  }
+
+  &--small {
+    flex-direction: row;
+    gap: 24px;
+    width: auto;
+
+    @media (max-width: 768px) {
+      flex-direction: column;
+    }
+
+    .image-card__img {
+      width: 180px;
+      height: 180px;
+
+      @media (max-width: 768px) {
+        width: 100%;
+        height: 200px;
+      }
+    }
+
+    .image-card__content {
+      padding: 0;
+    }
+
+    .image-card__text {
+      font-size: 14px;
+    }
+  }
+
+  &--medium {
+    // width: 432px;
+    // max-width: 432px;
+
+    .image-card__img {
+      height: 280px;
+    }
+  }
+
+  &--large {
+    width: 648px;
+
+    .image-card__img {
+      height: 280px;
+
+      @media (max-width: 768px) {
+        height: 240px;
+      }
+    }
+  }
+}
+
+// Shadow card specific overrides
+.shadow-card {
+  box-shadow: -5px 4px 15px 0 colours.$neutral-500;
+
+  &__content {
+    padding: 16px;
+  }
+
+  &__text {
+    margin-bottom: 4px;
+  }
+
+  &__labels {
+    margin-bottom: 8px;
+  }
+
+  &--small {
+    width: 431px;
+
+    .image-card__img {
+      height: 280px;
+    }
+
+    .image-card__content {
+      padding: 0;
+    }
+
+    .image-card__text {
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      width: 296px;
+
+      .image-card__img {
+        height: 208px;
+      }
+    }
+  }
+
+  &--large {
+    width: 432px;
+
+    .image-card__img {
+      height: 280px;
+    }
+
+    @media (max-width: 768px) {
+      width: 338px;
+
+      .image-card__img {
+        height: 238px;
+      }
+    }
+  }
+}
+
+// Contact card styles
+.contact-card {
+  width: 458px;
+  flex-direction: row;
+
+  .image-card__content {
+    padding: 7px;
+    padding-top: 0;
+  }
+
+  .image-card__image-wrapper {
+    width: 140px;
+    height: 140px;
+    margin-right: 20px;
+    border-radius: 50%;
+
+    .image-card__img {
+      height: 100%;
+    }
+  }
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    width: 328px;
+
+    .image-card__image-wrapper {
+      width: 80px;
+      height: 80px;
+    }
+  }
+}
+
+// Contact detail card
+.contact-detail {
+  flex-direction: row-reverse;
+  justify-content: flex-end;
+  gap: 40px;
+
+  .image-card__image-wrapper {
+    height: 620px;
+    width: 760px;
+    border-radius: 0;
+
+    .image-card__img {
+      border-radius: 0;
+    }
+  }
+
+  @media (max-width: 768px) {
+    flex-direction: column-reverse;
+
+    .image-card__image-wrapper {
+      height: 240px;
+      width: 100%;
+    }
+  }
+}
+
+
+.document-card{
+  &:hover {
+    & > div {
+      background-color: colours.$neutral-500 !important;
+    }
+  }
+
+  &:focus {
+    & > div {
+      background-color: colours.$interaction-200 !important;
+    }
+  }
+}
+
+.vertical-crausel-card {
+  width: 320px;
+  height: 440px;
+  border-radius: 8px;
+
+  .overlay {
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0) 52.19%, rgba(0, 0, 0, 0.29871) 61.45%, #000000 89.22%);
+    width: 100%;
+    height: 100%;
+    position: relative;
+
+    .content {
+      display: flex;
+      color: colours.$surface-100;
+      padding: 16px;
+      position: absolute;
+      bottom: 0;
+      justify-content: space-between;
+      width: 100%;
+      align-items: end;
+      a {
+        transform: rotate(-45deg);
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    width: 296px;
+    height: 408px;
+  }
+}
+
+.horizontal-crausel-card {
+  display: flex;
+  gap: 80px;
+  img {
+    width: 720px;
+    height: 400px;
+    border-radius: 8px;
+  }
+
+  .content {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    .button-wrapper {
+      display: flex;
+      gap: 16px;
+      margin-top: 20px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    gap: 24px;
+    align-items: center;
+
+    img {
+      width: 328px;
+      height: 224px;
+    }
+
+    .content {
+      align-items: center;
+    }
+
+    .button-wrapper {
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+  }
+}
+
+.full-crausel-card {
+  width: 100%;
+  height: 620px;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  @media (max-width: 768px) {
+    height: 240px;
+  }
+}
+
+.list-card{
+  // &:hover {
+  //   background-color: colours.$interaction-100;
+  // }
+
+  // &:focus {
+  //   background-color: colours.$interaction-200;
+  // }
+}

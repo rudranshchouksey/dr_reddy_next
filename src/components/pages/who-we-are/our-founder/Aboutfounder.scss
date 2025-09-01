@@ -1,0 +1,373 @@
+@use "../../../../assets/styles/partials/colours.scss" as colors;
+
+.founder-img {
+    position: relative;
+    border-radius: 8px;
+    height: 480px;
+
+    &::before {
+        content: '';
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(270deg, rgba(0, 0, 0, 0) 64.72%, #000000 100%);
+        position: absolute;
+        inset: 0px;
+        border-radius: 8px;
+    }
+
+    img {
+        width: 100%;
+        height: 100%;
+        border-radius: 8px;
+
+        @media (max-width:575px) {
+            object-fit: cover;
+        }
+    }
+
+    @media (max-width:575px) {
+        height: 408px;
+    }
+
+
+    .founder-quote {
+        position: absolute;
+        top: 40px;
+        left: 40px;
+
+        @media (max-width:575px) {
+            bottom: 24px;
+            left: 16px;
+            top: auto;
+        }
+
+        P {
+            color: colors.$neutral-400;
+
+            &:first-child {
+                margin-bottom: 16px;
+            }
+        }
+
+        span {
+            color: colors.$neutral-700;
+        }
+    }
+}
+
+.founder-story {
+    max-width: 760px;
+    width: 100%;
+    margin: 40px auto 160px auto;
+
+    @media (max-width:575px) {
+        margin: 32px 0px 72px;
+        max-width: 100%;
+    }
+}
+
+.founder-education-img {
+    width: 100%;
+    height: 100%;
+    max-height: 454px;
+    border-radius: 8px;
+    overflow: hidden;
+
+    @media (max-width:575px) {
+        min-height: 240px;
+    }
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+.founder-education-information {
+    h3 {
+        margin-bottom: 12px;
+    }
+}
+
+.founder-first-foundation {
+    max-width: 760px;
+    width: 100%;
+    margin: 160px auto 48px auto;
+
+    @media (max-width:575px) {
+        margin: 72px auto 32px auto;
+    }
+
+    h3 {
+        margin-bottom: 32px;
+        text-align: center;
+
+        @media (max-width:575px) {
+            margin-bottom: 8px;
+        }
+    }
+}
+
+.first-foundation {
+    width: 100%;
+    height: 460px;
+    max-height: 460px;
+
+    @media (max-width:575px) {
+        min-height: 240px;
+    }
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+.philanthropic-section {
+    p {
+        margin-bottom: 48px;
+
+        @media (max-width:575px) {
+            margin-bottom: 32px;
+        }
+    }
+
+    .philanthropic-img {
+        margin-bottom: 48px;
+
+        @media (max-width:575px) {
+            margin-bottom: 32px;
+        }
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+
+            @media (max-width:575px) {
+                border-radius: 8px;
+            }
+        }
+
+        @media (max-width:575px) {
+            height: 336px;
+        }
+    }
+}
+
+.passing-torch-section {
+    margin-bottom: 160px;
+
+    @media (max-width:575px) {
+        margin-bottom: 72px;
+    }
+}
+
+.founder-memorial-section {
+    background-color: colors.$surface-300;
+    padding: 72px 0px 100px;
+    text-align: center;
+
+    h2 {
+        margin-bottom: 15px;
+    }
+}
+
+
+// 
+
+.lecture-img {
+    height: 342px;
+    border-radius: 8px;
+
+    @media (max-width:575px) {
+        height: 160px;
+    }
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+}
+
+.lecture-information {
+    h2 {
+        margin-bottom: 12px;
+        font-weight: 500;
+    }
+}
+
+// 
+.memorial-lecture-section {
+    margin: 150px 0px;
+
+    @media (max-width:575px) {
+        margin: 95px 0px;
+    }
+
+    .date-format {
+        color: colors.$neutral-300;
+    }
+
+    p {
+        margin-bottom: 8px;
+    }
+
+    h3 {
+        margin-bottom: 28px;
+    }
+
+    .memorial-lecture-video {
+        position: relative;
+        height: 480px;
+        margin: auto 40px;
+
+        video,
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+
+            @media (min-width: 575px) {
+                border-radius: 8px;
+            }
+        }
+
+        &::after {
+            content: "";
+            background: linear-gradient(270deg, rgba(0, 0, 0, 0) 47.56%, #000000 100%);
+            position: absolute;
+            top: 0;
+            left: 0;
+            bottom: 0;
+            height: 100%;
+            width: 100%;
+            z-index: 1;
+            border-radius: 8px 0 0 8px;
+
+            @media (max-width:575px) {
+                background: linear-gradient(180deg, rgba(0, 0, 0, 0) 53.12%, rgba(0, 0, 0, 0.5) 64.18%, #000000 89.06%);
+            }
+        }
+
+        .lecture-video-title {
+            position: absolute;
+            bottom: 32px;
+            left: 32px;
+            z-index: 2;
+
+            .default-btn-style {
+                max-width: 56px;
+                max-height: 56px;
+
+                @media (min-width: 575px) {
+                    max-width: 40px;
+                    max-height: 40px;
+                }
+            }
+
+            span {
+                color: colors.$neutral-400 !important;
+                margin-bottom: 4px;
+                display: block;
+            }
+
+            p {
+                max-width: 320px;
+                color: #fff !important;
+            }
+        }
+
+        @media (max-width:575px) {
+            margin: 0px;
+
+            &::after {
+                border-radius: 0px;
+            }
+        }
+    }
+
+    .memorial-lecture-information {
+        display: flex;
+        align-items: self-start;
+        justify-content: space-between;
+        margin-top: 32px;
+
+        .first-box {
+            width: 65%;
+        }
+
+        .second-box {
+            width: 35%;
+            display: flex;
+            gap: 28px;
+            align-items: center;
+            justify-content: end;
+        }
+
+        @media (max-width: 575px) {
+            flex-direction: column-reverse;
+
+            .first-box {
+                width: 100%;
+            }
+
+            .second-box {
+                width: 100%;
+
+                display: flex;
+                justify-content: space-between;
+                margin-bottom: 24px;
+
+                .custom-btn {
+                    width: 100%;
+                    display: flex;
+                    flex-direction: row;
+                    margin-bottom: 24px;
+
+                    button {
+                        margin: unset !important;
+                    }
+
+                }
+            }
+
+
+        }
+    }
+}
+
+.founder-memorial-form {
+    .personal-information-detail {
+        max-width: 400px;
+        width: 100%;
+        margin: 0 auto;
+
+        @media (max-width:575px) {
+            max-width: 100%;
+        }
+
+        .personal-info {
+            margin-bottom: 28px;
+        }
+    }
+
+    .custom-btn {
+        button {
+            margin: 0 auto;
+            gap: 6px;
+        }
+    }
+}
+
+.about-the-leader-banner {
+    .our-efforts-text {
+        p {
+            color: #fff;
+        }
+    }
+}

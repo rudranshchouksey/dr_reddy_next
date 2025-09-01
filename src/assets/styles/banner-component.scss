@@ -1,0 +1,354 @@
+@use './partials/colours.scss' as colours;
+
+// Key contacts
+.corporate-office-title {
+    h3 {
+        margin-bottom: 44px;
+
+        @media (max-width:575px) {
+            margin-bottom: 48px;
+        }
+    }
+
+    h4 {
+        font-weight: 700;
+        margin-bottom: 16px;
+
+        @media (max-width:991px) {
+            margin-bottom: 4px;
+        }
+    }
+
+    p {
+        br {
+            @media (max-width:575px) {
+                display: none;
+            }
+        }
+    }
+
+    .corporate-office-contact {
+        display: flex;
+        align-items: center;
+        gap: 32px;
+        margin-top: 18px;
+
+        @media (max-width:991px) {
+            margin-top: 16px;
+        }
+
+        @media (max-width:575px) {
+            flex-direction: column;
+            align-items: baseline;
+            gap: 14px;
+        }
+
+        a {
+            display: flex;
+            align-items: end;
+            gap: 6px;
+            text-decoration: unset;
+            font-weight: 600;
+            transition: all 0.2s ease;
+
+            &:hover {
+                span {
+                    transition: all 0.3s ease;
+                    transform: translateX(5px);
+                }
+            }
+        }
+    }
+}
+
+.investors-tab {
+    border-bottom: 1px solid colours.$neutral-500;
+    padding-bottom: 64px;
+
+    @media (max-width:575px) {
+        margin-bottom: 0px !important;
+        border-bottom: unset;
+    }
+}
+
+.investor-relation-card {
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+
+    @media (max-width:575px) {
+        flex-wrap: wrap;
+        gap: 48px;
+    }
+
+    h2 {
+        br {
+            @media (max-width:575px) {
+                display: none;
+            }
+        }
+    }
+
+    .retail-investors-card {
+        h4 {
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        p {
+            margin-bottom: 16px;
+        }
+
+        a {
+            display: flex;
+            gap: 6px;
+            text-decoration: unset;
+            align-items: center;
+            font-weight: 600;
+
+            &:hover {
+                span {
+                    transform: translateX(5px);
+                    color: colours.$neutral-600;
+                }
+            }
+
+            span {
+                transition: all 0.3s ease;
+            }
+        }
+    }
+}
+
+.investor-relation {
+    margin-top: 160px;
+
+    @media (max-width:991px) {
+        margin-top: 72px;
+    }
+
+    h2 {
+        margin-bottom: 48px;
+    }
+
+    .investor-profile-card {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+
+        @media (max-width:575px) {
+            flex-wrap: wrap;
+            margin-bottom: 56px;
+        }
+    }
+
+    .investor-profile-detail {
+        h3 {
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+
+        p {
+            max-width: 300px;
+            width: 100%;
+
+            @media (max-width:991px) {
+                max-width: 100%;
+            }
+        }
+    }
+
+    .investor-realations-team {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+        margin-top: 15px;
+
+        svg {
+            font-size: 20px;
+        }
+
+        @media (max-width:575px) {
+            flex-direction: column;
+            align-items: start;
+            gap: 14px;
+            margin-top: 16px;
+        }
+
+        a {
+            display: flex;
+            align-items: end;
+            text-decoration: unset;
+            font-weight: 600;
+            gap: 6px;
+
+            &:hover {
+                span {
+                    transform: translateX(5px);
+                    color: colours.$neutral-600;
+                }
+            }
+
+            span {
+                transition: all 0.3s ease;
+            }
+        }
+    }
+}
+
+// For Investor
+
+.for-investor-card {
+    background-color: colours.$surface-300;
+    padding: 32px 40px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    @media (max-width:991px) {
+        margin-top: 70px;
+    }
+
+    @media (max-width:575px) {
+        flex-direction: column;
+        align-items: center;
+        padding: 40px 15px;
+    }
+
+    .investor-card-wrap {
+        display: flex;
+        gap: 16px;
+
+        @media (max-width:575px) {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        h4 {
+            margin-bottom: 12px;
+            font-weight: 700;
+
+            @media (max-width:575px) {
+                text-align: center;
+            }
+        }
+
+        p {
+            @media (max-width:575px) {
+                text-align: center;
+            }
+        }
+    }
+
+    .custom-btn {
+        @media (max-width:575px) {
+
+            margin-top: 40px;
+        }
+    }
+}
+
+// Potential Partners
+.potential-partner {
+    h2 {
+        margin-bottom: 75px;
+
+        @media (max-width:991px) {
+            margin-bottom: 48px;
+        }
+    }
+
+    .business-partner-card {
+        .business-partner-informaton {
+            max-width: 530px;
+            width: 100%;
+
+            h4 {
+                margin-bottom: 8px;
+                font-weight: 700;
+            }
+
+            p {
+                margin-bottom: 32px;
+
+                @media (max-width:575px) {
+                    margin-bottom: 20px;
+                }
+            }
+        }
+    }
+}
+
+// Media
+
+.media-relation {
+    margin-top: 0px;
+}
+
+// European Representatives
+
+.data-protection-title {
+    margin-bottom: 64px;
+
+    @media (max-width:575px) {
+        margin-bottom: 56px;
+    }
+
+    h2 {
+        margin-bottom: 24px;
+
+        @media (max-width:575px) {
+            margin-bottom: 8px;
+        }
+    }
+}
+
+.gdpr-card-content {
+    h4 {
+        font-weight: 700;
+        margin-bottom: 32px;
+
+        @media (max-width:575px) {
+            margin-bottom: 4px;
+        }
+    }
+
+    p {
+        margin-bottom: 18px;
+    }
+
+    a {
+        text-decoration: unset;
+        font-weight: 700;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+    }
+}
+
+.gdpr-location {
+    border-top: 1px solid colours.$neutral-500;
+    margin-top: 32px;
+    padding-top: 32px;
+    max-width: 400px;
+    width: 100%;
+    margin-bottom: 200px;
+
+    @media (max-width:575px) {
+        margin-bottom: 70px;
+    }
+
+    h4 {
+        margin-bottom: 16px;
+    }
+
+    p {
+        max-width: 200px;
+        width: 100%;
+
+        @media (max-width:575px) {
+            max-width: 170px;
+        }
+    }
+}
